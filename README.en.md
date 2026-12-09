@@ -164,4 +164,4 @@ CI runs on GitHub Actions across Python 3.11 and 3.12: unit tests, end-to-end, a
 
 ## License
 
-The project source is licensed under the MIT License. See [LICENSE](LICENSE). Third-party components retain their respective licenses.
+The project source is licensed under the GNU AGPL-3.0 License. See [LICENSE](LICENSE). Third-party components retain their respective licenses.

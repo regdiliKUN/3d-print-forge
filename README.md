@@ -430,4 +430,4 @@ python devctl.py done s7   # 验收并标记
 
 ## 许可
 
-项目源码采用 MIT 许可证，见 [LICENSE](LICENSE)。第三方组件适用各自的许可证。
+项目源码采用 AGPL-3.0 许可证，见 [LICENSE](LICENSE)。第三方组件适用各自的许可证。
