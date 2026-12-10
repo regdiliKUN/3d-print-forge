@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # 3D Print Forge
 
 > English documentation: [README.en.md](README.en.md)

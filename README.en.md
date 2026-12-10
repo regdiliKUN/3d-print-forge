@@ -1,3 +1,5 @@
+[简体中文](README.md) | **English** | [日本語](README.ja.md)
+
 # 3D Print Forge
 
 An all-in-one local web toolkit that takes an STL from import to a print-ready part. Step-by-step wizard, seven-point mesh inspection, automated repair, hollowing with drain holes, support generation, parameter advice, and batch processing — all in one browser UI.
